@@ -1,0 +1,29 @@
+.prayer-header {
+  width: 100%;
+  background: #ffffff;
+  padding: 10px 2.5rem; /* Reduced top padding */
+  display: flex;
+  justify-content: center;
+}
+
+.prayer-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1400px;
+  width: 100%;
+  gap: 1.5rem;
+}
+
+.prayer-column,
+.jummah-column {
+  flex: 1;
+}
+
+/* Stack on small screens */
+@media (max-width: 768px) {
+  .prayer-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+  }
+}

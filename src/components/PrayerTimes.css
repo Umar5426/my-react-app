@@ -1,0 +1,143 @@
+/* ---------- PRAYER TIMES ---------- */
+.prayer-section {
+  text-align: left;
+  padding: 1rem 0;
+  padding-top: 0px;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #124c2b;
+  margin-bottom: 0.4rem;
+}
+
+.prayer-date {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+/* Up Next Card */
+.next-prayer-card {
+  background: #ecfdf5;
+  border-left: 5px solid #124c2b;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.upnext-label {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 0.2rem;
+}
+
+.next-prayer-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #124c2b;
+  margin: 0;
+}
+
+.next-prayer-time {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #124c2b;
+}
+
+/* Grid for all prayer times */
+.prayer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+
+.prayer-card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.prayer-card.highlighted {
+  background: #e0f2f1;
+  border: 1px solid #124c2b;
+}
+
+.prayer-name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.prayer-time {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #124c2b;
+}
+
+/* ---------- JUMMAH SCHEDULE ---------- */
+.jummah-container {
+  text-align: left;
+  padding: 1rem 0;
+}
+
+.jummah-heading {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #124c2b;
+  margin-bottom: 1rem;
+}
+
+.jummah-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+
+.jummah-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.jummah-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.jummah-khutbah {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #124c2b;
+  margin-bottom: 0.5rem;
+}
+
+.jummah-time {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #124c2b;
+  margin-bottom: 0.3rem;
+}
+
+.jummah-khateeb {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .prayer-grid,
+  .jummah-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .jummah-grid {
+    grid-template-columns: 1fr;
+  }
+}

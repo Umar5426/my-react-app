@@ -1,24 +1,34 @@
-import logo from './logo.svg';
-import './App.css';
+// app.js
+import React from 'react';
+import Navbar from './components/Navbar';
+import Events from './components/Events';
+import Contact from './components/ContactForm';
+import Footer from './components/Footer';
+import Map from './components/MapLocation';
+import { ThemeProvider } from 'next-themes';
+import { LanguageProvider } from "./context/LanguageContext";
+import './App.css'; // Import the CSS for basic styles
+import Carousel from './components/Carousel';
+import PrayerHeader from './components/PrayerHeader';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <LanguageProvider>
+      <ThemeProvider attribute="class" defaultTheme="light" enableSystem={true}>
+        <div className="app-wrapper">
+          <Navbar />
+          <div className="app-container">
+            <div className="app-header-space"></div>
+            <Carousel />
+            <PrayerHeader />
+            <Events />
+            <Map />
+            <Contact />
+          </div>
+          <Footer />
+        </div>
+      </ThemeProvider>
+    </LanguageProvider>
   );
 }
 
